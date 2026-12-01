@@ -2,7 +2,7 @@
   "lens": 1,
   "title": "Recession risk",
   "subtitle": "Leading and coincident indicators of an economic downturn.",
-  "updated_at": "2026-11-28T04:53:12Z",
+  "updated_at": "2026-12-01T01:37:10Z",
   "indicators": [
     {
       "id": "yield_curve_10y3m",
@@ -111,11 +111,11 @@
         "kind": "builder_failure",
         "since": "2026-09-21T18:06:05Z",
         "status_before": "benign",
-        "days": 63,
+        "days": 70,
         "reason": "LEI six-month change unavailable; refusing to classify without it",
         "group": "monthly",
         "parked": true,
-        "message": "STALE — the refresh for this row has failed since 2026-09-21 (63 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: LEI six-month change unavailable; refusing to classify without it"
+        "message": "STALE — the refresh for this row has failed since 2026-09-21 (70 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: LEI six-month change unavailable; refusing to classify without it"
       }
     },
     {
@@ -163,7 +163,16 @@
       "source_url": "https://www.multpl.com/shiller-pe",
       "secondary_source_url": "https://www.gurufocus.com/economic_indicators/56/sp-500-shiller-cape-ratio",
       "notes": "Method note: the headline is multpl's daily CAPE on the latest price with lagged earnings; the chart is the monthly Shiller series (public Yale dataset), so the last monthly point sits slightly below the daily figure in a rising market. Cross-checked within tolerance at first use; see VERIFICATION.md. The reading is far above long-run norms (multpl long-run mean 17.45, median 16.14), which historically maps to weak decade-ahead returns — a caveat on future returns, not a recession timer.",
-      "builder": "build_cape"
+      "builder": "build_cape",
+      "stale": {
+        "kind": "builder_failure",
+        "since": "2026-12-01T01:37:10Z",
+        "status_before": "context",
+        "days": 0,
+        "reason": "Fetch failed for https://www.multpl.com/shiller-pe after 3 attempts: <urlopen error [Errno 111] Connection refused>",
+        "group": "monthly",
+        "parked": false
+      }
     }
   ]
 }

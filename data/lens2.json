@@ -2,7 +2,7 @@
   "lens": 2,
   "title": "Market-peak froth",
   "subtitle": "Public-data gauges of euphoria and complacency.",
-  "updated_at": "2026-11-28T04:53:12Z",
+  "updated_at": "2026-12-01T01:37:10Z",
   "indicators": [
     {
       "id": "consumer_confidence_proxy",
@@ -74,7 +74,17 @@
       "source_url": "https://www.multpl.com/s-p-500-pe-ratio",
       "secondary_source_url": "https://www.multpl.com/s-p-500-pe-ratio/table/by-month",
       "notes": "The trailing multiple sits at the 92th percentile of monthly history since 1871 — a lot of optimism is already priced. Proxy substitution: trailing, not forward, earnings. Recent months in the calibration history are multpl estimates pending final earnings (marked on their table). Series identity verified against two sources (VERIFICATION.md).",
-      "builder": "build_pe"
+      "builder": "build_pe",
+      "stale": {
+        "kind": "builder_failure",
+        "since": "2026-12-01T01:37:10Z",
+        "status_before": "triggered",
+        "was_in_composite": true,
+        "days": 0,
+        "reason": "Fetch failed for https://www.multpl.com/s-p-500-pe-ratio after 3 attempts: <urlopen error [Errno 111] Connection refused>",
+        "group": "monthly",
+        "parked": false
+      }
     },
     {
       "id": "deal_ipo_froth",
@@ -100,7 +110,7 @@
         "since": "2026-11-16T21:51:04Z",
         "status_before": "triggered",
         "was_in_composite": true,
-        "days": 7,
+        "days": 14,
         "reason": "Renaissance layout changed: no Highcharts config found",
         "group": "monthly",
         "parked": false
@@ -130,8 +140,8 @@
         "since": "2026-11-16T21:51:04Z",
         "status_before": "triggered",
         "was_in_composite": true,
-        "days": 7,
-        "reason": "CPI year-on-year change unavailable for the latest month",
+        "days": 14,
+        "reason": "Fetch failed for https://www.multpl.com/s-p-500-pe-ratio after 3 attempts: <urlopen error [Errno 111] Connection refused>",
         "group": "monthly",
         "parked": false
       }
