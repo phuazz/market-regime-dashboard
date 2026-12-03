@@ -2,7 +2,7 @@
   "lens": 2,
   "title": "Market-peak froth",
   "subtitle": "Public-data gauges of euphoria and complacency.",
-  "updated_at": "2026-12-02T18:23:57Z",
+  "updated_at": "2026-12-03T22:14:04Z",
   "indicators": [
     {
       "id": "consumer_confidence_proxy",
@@ -31,25 +31,25 @@
     {
       "id": "retail_euphoria_aaii",
       "chart_line": {
-        "value": 28.1,
+        "value": 28.0,
         "label": "top-decile line (full weekly history)"
       },
       "name": "Retail Euphoria",
       "qualifier": "AAII bull-bear survey",
       "lens": 2,
       "in_composite": true,
-      "value": -8.9,
+      "value": 8.1,
       "unit": "pp",
       "signed": true,
       "decimals": 1,
       "cadence": "weekly",
-      "as_of": "2026-11-19",
-      "status": "eased",
+      "as_of": "2026-12-03",
+      "status": "quiet",
       "description": "Share of individual investors bullish minus bearish in the weekly AAII survey. Extreme bullishness is a contrarian warning — when everyone is optimistic, the buyers are already in.",
-      "threshold": "Triggered when the spread reaches the top decile of the full weekly history (currently +28.1 pp); eased when bears outnumber bulls.",
+      "threshold": "Triggered when the spread reaches the top decile of the full weekly history (currently +28.0 pp); eased when bears outnumber bulls.",
       "source_url": "https://www.aaii.com/sentimentsurvey",
       "secondary_source_url": "https://www.aaii.com/files/surveys/sentiment.xls",
-      "notes": "Bears outnumber bulls (spread -8.9 pp) — retail euphoria is off. This week: bulls 33.3%, bears 42.2%; spread percentile 21 across 2,050 weeks since 1987. Series identity verified against two sources (VERIFICATION.md).",
+      "notes": "The bull-bear spread of +8.1 pp is below the top-decile line (+28.0 pp). This week: bulls 42.7%, bears 34.7%; spread percentile 53 across 2,052 weeks since 1987. Series identity verified against two sources (VERIFICATION.md).",
       "builder": "build_aaii"
     },
     {
@@ -152,18 +152,18 @@
       "qualifier": "RPG minus RPV, 6 months",
       "lens": 2,
       "in_composite": true,
-      "value": -20.8,
+      "value": -22.1,
       "unit": "pp",
       "signed": true,
       "decimals": 1,
       "cadence": "daily",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "status": "eased",
       "description": "Six-month price-return gap between S&P 500 pure growth (RPG) and pure value (RPV). Sustained growth leadership marks froth-on speculation; value leadership eases it.",
       "threshold": "Triggered when growth leads by 10 pp or more over 126 trading sessions (about six months); eased when value leads.",
       "source_url": "https://finance.yahoo.com/quote/RPG/",
       "secondary_source_url": "https://stockanalysis.com/etf/rpg/",
-      "notes": "Value leads growth over six months (-20.8 pp) — froth leadership has switched off. Price returns, not total returns: RPV distributes a materially higher yield, so the spread slightly flatters growth (well inside the trigger margin). Series identity verified against two sources (VERIFICATION.md).",
+      "notes": "Value leads growth over six months (-22.1 pp) — froth leadership has switched off. Price returns, not total returns: RPV distributes a materially higher yield, so the spread slightly flatters growth (well inside the trigger margin). Series identity verified against two sources (VERIFICATION.md).",
       "builder": "build_value_growth"
     },
     {
@@ -214,7 +214,7 @@
   "composite": {
     "gauge_count": 7,
     "triggered_count": 3,
-    "eased_count": 2,
+    "eased_count": 1,
     "share_pct": 42.9,
     "alarm_share_pct": 62.5,
     "alarm_state": "below"
