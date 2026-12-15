@@ -2,7 +2,7 @@
   "lens": 2,
   "title": "Market-peak froth",
   "subtitle": "Public-data gauges of euphoria and complacency.",
-  "updated_at": "2026-12-12T12:26:16Z",
+  "updated_at": "2026-12-15T09:55:16Z",
   "indicators": [
     {
       "id": "consumer_confidence_proxy",
@@ -80,7 +80,7 @@
         "since": "2026-12-01T01:37:10Z",
         "status_before": "triggered",
         "was_in_composite": true,
-        "days": 7,
+        "days": 14,
         "reason": "Fetch failed for https://www.multpl.com/s-p-500-pe-ratio after 3 attempts: <urlopen error [Errno 111] Connection refused>",
         "group": "monthly",
         "parked": false
@@ -110,11 +110,11 @@
         "since": "2026-11-16T21:51:04Z",
         "status_before": "triggered",
         "was_in_composite": true,
-        "days": 21,
+        "days": 28,
         "reason": "Renaissance layout changed: no Highcharts config found",
         "group": "monthly",
         "parked": true,
-        "message": "STALE — the refresh for this row has failed since 2026-11-16 (21 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: Renaissance layout changed: no Highcharts config found"
+        "message": "STALE — the refresh for this row has failed since 2026-11-16 (28 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: Renaissance layout changed: no Highcharts config found"
       }
     },
     {
@@ -141,11 +141,11 @@
         "since": "2026-11-16T21:51:04Z",
         "status_before": "triggered",
         "was_in_composite": true,
-        "days": 21,
+        "days": 28,
         "reason": "Fetch failed for https://www.multpl.com/s-p-500-pe-ratio after 3 attempts: <urlopen error [Errno 111] Connection refused>",
         "group": "monthly",
         "parked": true,
-        "message": "STALE — the refresh for this row has failed since 2026-11-16 (21 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: Fetch failed for https://www.multpl.com/s-p-500-pe-ratio after 3 attempts: <urlopen error [Errno 111] Connection refused>"
+        "message": "STALE — the refresh for this row has failed since 2026-11-16 (28 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: Fetch failed for https://www.multpl.com/s-p-500-pe-ratio after 3 attempts: <urlopen error [Errno 111] Connection refused>"
       }
     },
     {

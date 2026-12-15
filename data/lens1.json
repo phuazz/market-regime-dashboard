@@ -2,7 +2,7 @@
   "lens": 1,
   "title": "Recession risk",
   "subtitle": "Leading and coincident indicators of an economic downturn.",
-  "updated_at": "2026-12-12T12:26:16Z",
+  "updated_at": "2026-12-15T09:55:07Z",
   "indicators": [
     {
       "id": "yield_curve_10y3m",
@@ -111,11 +111,11 @@
         "kind": "builder_failure",
         "since": "2026-09-21T18:06:05Z",
         "status_before": "benign",
-        "days": 77,
+        "days": 84,
         "reason": "LEI six-month change unavailable; refusing to classify without it",
         "group": "monthly",
         "parked": true,
-        "message": "STALE — the refresh for this row has failed since 2026-09-21 (77 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: LEI six-month change unavailable; refusing to classify without it"
+        "message": "STALE — the refresh for this row has failed since 2026-09-21 (84 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: LEI six-month change unavailable; refusing to classify without it"
       }
     },
     {
@@ -168,7 +168,7 @@
         "kind": "builder_failure",
         "since": "2026-12-01T01:37:10Z",
         "status_before": "context",
-        "days": 7,
+        "days": 14,
         "reason": "Fetch failed for https://www.multpl.com/shiller-pe after 3 attempts: <urlopen error [Errno 111] Connection refused>",
         "group": "monthly",
         "parked": false
