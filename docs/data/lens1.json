@@ -2,7 +2,7 @@
   "lens": 1,
   "title": "Recession risk",
   "subtitle": "Leading and coincident indicators of an economic downturn.",
-  "updated_at": "2026-12-19T02:31:00Z",
+  "updated_at": "2026-12-21T20:58:27Z",
   "indicators": [
     {
       "id": "yield_curve_10y3m",
@@ -66,18 +66,18 @@
       "name": "Manufacturing PMI",
       "qualifier": "S&P Global, ISM proxy",
       "lens": 1,
-      "value": 53.8,
+      "value": 52.2,
       "unit": "index",
       "signed": false,
       "decimals": 1,
       "cadence": "monthly",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-01",
       "status": "benign",
       "description": "Purchasing managers' survey of US manufacturing; readings below 50 indicate contraction. The ISM headline is licensed, so the S&P Global US Manufacturing PMI headline is used as the documented free proxy.",
       "threshold": "Below 50 = watch. Below 48 and lower than three months earlier = elevated.",
       "source_url": "https://tradingeconomics.com/united-states/manufacturing-pmi",
       "secondary_source_url": "https://www.pmi.spglobal.com/Public/Release/PressReleases",
-      "notes": "PMI of 53.8 is above the 50 expansion line. Proxy substitution: ISM headline is licensed; the S&P Global headline is a different survey that can diverge from ISM. Series identity verified against two sources (VERIFICATION.md).",
+      "notes": "PMI of 52.2 is above the 50 expansion line. Proxy substitution: ISM headline is licensed; the S&P Global headline is a different survey that can diverge from ISM. Series identity verified against two sources (VERIFICATION.md).",
       "builder": "build_pmi"
     },
     {
@@ -111,11 +111,11 @@
         "kind": "builder_failure",
         "since": "2026-09-21T18:06:05Z",
         "status_before": "benign",
-        "days": 84,
+        "days": 91,
         "reason": "LEI six-month change unavailable; refusing to classify without it",
         "group": "monthly",
         "parked": true,
-        "message": "STALE — the refresh for this row has failed since 2026-09-21 (84 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: LEI six-month change unavailable; refusing to classify without it"
+        "message": "STALE — the refresh for this row has failed since 2026-09-21 (91 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: LEI six-month change unavailable; refusing to classify without it"
       }
     },
     {
@@ -177,10 +177,11 @@
         "kind": "builder_failure",
         "since": "2026-12-01T01:37:10Z",
         "status_before": "context",
-        "days": 14,
+        "days": 20,
         "reason": "Fetch failed for https://www.multpl.com/shiller-pe after 3 attempts: <urlopen error [Errno 111] Connection refused>",
         "group": "monthly",
-        "parked": false
+        "parked": true,
+        "message": "STALE — the refresh for this row has failed since 2026-12-01 (20 days), so the value and date shown are its last successful read rather than a current one. The row is demoted to context and sits outside the lens roll-up until a refresh succeeds, which happens automatically. Reason: Fetch failed for https://www.multpl.com/shiller-pe after 3 attempts: <urlopen error [Errno 111] Connection refused>"
       }
     }
   ]
