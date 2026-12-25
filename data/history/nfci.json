@@ -3,7 +3,7 @@
   "name": "Chicago Fed National Financial Conditions Index",
   "unit": "index",
   "source_url": "https://fred.stlouisfed.org/series/NFCI",
-  "updated_at": "2026-12-24T03:36:31Z",
+  "updated_at": "2026-12-25T03:18:07Z",
   "dates": [
     "1971-01-08",
     "1971-01-15",
