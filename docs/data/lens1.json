@@ -2,7 +2,7 @@
   "lens": 1,
   "title": "Recession risk",
   "subtitle": "Leading and coincident indicators of an economic downturn.",
-  "updated_at": "2026-12-25T03:18:10Z",
+  "updated_at": "2026-12-26T03:16:17Z",
   "indicators": [
     {
       "id": "yield_curve_10y3m",

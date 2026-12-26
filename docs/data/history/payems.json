@@ -3,7 +3,7 @@
   "name": "Total nonfarm payrolls",
   "unit": "thousands",
   "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-  "updated_at": "2026-12-25T03:18:05Z",
+  "updated_at": "2026-12-26T03:16:10Z",
   "dates": [
     "1939-01-01",
     "1939-02-01",

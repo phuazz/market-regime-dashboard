@@ -2,7 +2,7 @@
   "lens": 3,
   "title": "Price trend",
   "subtitle": "Confirmation that the market is actually rolling over.",
-  "updated_at": "2026-12-25T03:18:10Z",
+  "updated_at": "2026-12-26T03:16:17Z",
   "indicators": [
     {
       "id": "sma_trend_sp500",
