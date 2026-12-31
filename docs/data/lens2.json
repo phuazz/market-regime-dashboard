@@ -2,7 +2,7 @@
   "lens": 2,
   "title": "Market-peak froth",
   "subtitle": "Public-data gauges of euphoria and complacency.",
-  "updated_at": "2026-12-30T03:40:05Z",
+  "updated_at": "2026-12-31T03:48:42Z",
   "indicators": [
     {
       "id": "consumer_confidence_proxy",
@@ -50,17 +50,7 @@
       "source_url": "https://www.aaii.com/sentimentsurvey",
       "secondary_source_url": "https://www.aaii.com/files/surveys/sentiment.xls",
       "notes": "Bears outnumber bulls (spread -1.4 pp) — retail euphoria is off. This week: bulls 38.0%, bears 39.3%; spread percentile 33 across 2,040 weeks since 1987. Series identity verified against two sources (VERIFICATION.md).",
-      "builder": "build_aaii",
-      "stale": {
-        "kind": "builder_failure",
-        "since": "2026-12-30T03:40:05Z",
-        "status_before": "eased",
-        "was_in_composite": true,
-        "days": 0,
-        "reason": "Fetch failed for https://www.aaii.com/files/surveys/sentiment.xls after 3 attempts: HTTP Error 403: Forbidden",
-        "group": "daily",
-        "parked": false
-      }
+      "builder": "build_aaii"
     },
     {
       "id": "growth_expectation_pe",
@@ -165,18 +155,18 @@
       "qualifier": "RPG minus RPV, 6 months",
       "lens": 2,
       "in_composite": true,
-      "value": -21.8,
+      "value": -17.8,
       "unit": "pp",
       "signed": true,
       "decimals": 1,
       "cadence": "daily",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "status": "eased",
       "description": "Six-month price-return gap between S&P 500 pure growth (RPG) and pure value (RPV). Sustained growth leadership marks froth-on speculation; value leadership eases it.",
       "threshold": "Triggered when growth leads by 10 pp or more over 126 trading sessions (about six months); eased when value leads.",
       "source_url": "https://finance.yahoo.com/quote/RPG/",
       "secondary_source_url": "https://stockanalysis.com/etf/rpg/",
-      "notes": "Value leads growth over six months (-21.8 pp) — froth leadership has switched off. Price returns, not total returns: RPV distributes a materially higher yield, so the spread slightly flatters growth (well inside the trigger margin). Series identity verified against two sources (VERIFICATION.md).",
+      "notes": "Value leads growth over six months (-17.8 pp) — froth leadership has switched off. Price returns, not total returns: RPV distributes a materially higher yield, so the spread slightly flatters growth (well inside the trigger margin). Series identity verified against two sources (VERIFICATION.md).",
       "builder": "build_value_growth"
     },
     {
@@ -189,18 +179,18 @@
       "qualifier": "Chicago Fed NFCI",
       "lens": 2,
       "in_composite": true,
-      "value": -0.438,
+      "value": -0.458,
       "unit": "index",
       "signed": true,
       "decimals": 2,
       "cadence": "weekly",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-25",
       "status": "quiet",
       "description": "The Chicago Fed's weekly composite of financial conditions; negative is looser than average. Deeply loose conditions signal complacent risk appetite — the fuel of late-cycle froth.",
       "threshold": "Triggered when conditions are in the loosest 20% of weekly readings since 1971.",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "secondary_source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
-      "notes": "Financial conditions (-0.44) sit at the 45th loosest percentile since 1971, outside the complacent tail. Series identity verified against two sources (VERIFICATION.md).",
+      "notes": "Financial conditions (-0.46) sit at the 44th loosest percentile since 1971, outside the complacent tail. Series identity verified against two sources (VERIFICATION.md).",
       "builder": "build_nfci"
     },
     {
