@@ -3,7 +3,7 @@
   "name": "Unemployment rate",
   "unit": "pct",
   "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-  "updated_at": "2027-01-01T03:56:23Z",
+  "updated_at": "2027-01-02T03:37:20Z",
   "dates": [
     "1948-01-01",
     "1948-02-01",
